@@ -1,0 +1,5 @@
+Intercepts the main servo drive signals and on demand replaces with a stop (mid point) signal.
+
+Connected to the motor controllers via 8 way cables, power, servo and encoder feedback
+
+Connected to the main controller via a 4 way cable, power and servo signals (left + right)
