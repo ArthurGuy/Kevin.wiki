@@ -1,7 +1,7 @@
 There are 2 controllers mounted on the underside of the chassis.
 
 
-Motor controller - Motor isolator
+### Motor controller - Motor isolator
 8 pin connection using cat 5 cable and circular locking connectors
 ```
 Pin  Wire Colour
