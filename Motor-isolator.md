@@ -13,7 +13,7 @@ White & Green - Drive signal, Left, Right
 #### Motor controller out
 
 8 pin connector
-`
+```
 1 Black
 2 Red
 3 White
@@ -22,4 +22,4 @@ White & Green - Drive signal, Left, Right
 6 Orange
 7 Yellow
 8 Brown
-`
+```
