@@ -14,16 +14,16 @@ White & Green - Drive signal, Left, Right
 
 ##### 8 pin connector
 
-| Pin  | Colour | Signal |
-| ---- | ------ | ------ |
-| 1    | Black  | Ground |
-| 2    | Red    | 5V     |
-| 3    | White  |        |
-| 4    | Blue   |        |
-| 5    | Green  |        |
-| 6    | Orange |        |
-| 7    | Yellow |        |
-| 8    | Brown  |        |
+| Pin  | Colour | Signal           |
+| ---- | ------ | ---------------- |
+| 1    | Black  | Ground           |
+| 2    | Red    | Controller power |
+| 3    | White  | Left             |
+| 4    | Blue   | Right            |
+| 5    | Green  | Left A           |
+| 6    | Orange | Left B           |
+| 7    | Yellow | Right A          |
+| 8    | Brown  | Right B          |
 
 
 ##### 4 Pin connector
