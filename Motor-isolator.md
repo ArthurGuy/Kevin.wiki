@@ -12,14 +12,26 @@ White & Green - Drive signal, Left, Right
 
 #### Motor controller out
 
-8 pin connector
-```
-1 Black
-2 Red
-3 White
-4 Blue
-5 Green
-6 Orange
-7 Yellow
-8 Brown
-```
+##### 8 pin connector
+
+| Pin  | Colour | Signal |
+| ---- | ------ | ------ |
+| 1    | Black  | Ground |
+| 2    | Red    | 5V     |
+| 3    | White  |        |
+| 4    | Blue   |        |
+| 5    | Green  |        |
+| 6    | Orange |        |
+| 7    | Yellow |        |
+| 8    | Brown  |        |
+
+
+##### 4 Pin connector
+Isolator to main control
+
+| Pin  | Colour | Signal |
+| ---- | ------ | ------ |
+| 1    | Black  | Ground |
+| 2    | Red    | 5V     |
+| 3    | White  | Left   |
+| 4    | Green  | Right  |
