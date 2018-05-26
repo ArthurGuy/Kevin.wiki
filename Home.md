@@ -1,1 +1,1 @@
-Welcome to the Kevin wiki!
+Random notes on the build, wiring and programming of the rover, mainly so I don't need to learn everything again when I come back to something.
