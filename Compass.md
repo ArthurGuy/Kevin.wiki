@@ -1,0 +1,2 @@
+Internal and external compass, these are orientated the way you would expect, no rotation settings are needed.
+The raw data can be seen on the ax1, ax2, ay1 & ay2 parameters. The x's and y's should track each other.
