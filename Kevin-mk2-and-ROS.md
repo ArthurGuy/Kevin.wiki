@@ -15,3 +15,11 @@ Build the workspace
 
 Start ROS
 `roscore`
+
+Start Kinect
+`roslaunch freenect_launch freenect.launch`
+
+Display image preview
+`rosrun image_view image_view image:=/camera/rgb/image_color`
+
+http://wiki.ros.org/openni_launch/Tutorials/QuickStart
